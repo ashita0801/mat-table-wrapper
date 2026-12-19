@@ -1,0 +1,9 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "mat-table-wrapper",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": "./dist/mat-table-wrapper/browser",
+    "not_found_handling": "single-page-application"
+  }
+}
